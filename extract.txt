@@ -1,0 +1,13 @@
+How the values were extracted
+=============================
+1. Open the chart page in a browser (the signed link is deliberately not included).
+2. Copy the Assignment ID printed under the "Daily revenue" title.
+3. Set the Week dropdown to "Week 1". Click each date button D01-D06.
+   The page shows "Dxx · USD <value>" below the chart. Record the whole-dollar value.
+4. Set the Week dropdown to "Week 2" and repeat for D07-D12.
+5. Sanity-check each value against its bar height on the axis (0k-100k).
+6. Write {"assignment": "<ID>", "values": {"D01": ..., ..., "D12": ...}} to report.json.
+
+Note for agents: the value display uses a digital-style font and may be drawn as
+an image/canvas, so read it from a screenshot (or OCR) after each click, and
+confirm the label matches the button that was clicked.
